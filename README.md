@@ -2,7 +2,7 @@
 
 This repository contains analysis code and study materials for the manuscript:
 
-**Health-seeking with Large Language Models: Prevalence, Predictors, and Adverse Effects**
+**Prevalence, Correlates, and Adverse Effects of Health-Related Large Language Model Use: A Dual-Cohort Study**
 
 The original individual-level DigiHero and PSYMPACT datasets are not distributed with this repository because they contain sensitive health-related information and are subject to data protection restrictions. To support code review and partial reproducibility, the repository provides a script that creates fully synthetic demonstration datasets with the variable structures required by the notebooks.
 
@@ -36,13 +36,6 @@ The synthetic datasets are for code execution and review only. They do not conta
 │   └── run_notebook_demo.py
 ├── requirements.txt
 └── README.md
-```
-
-Only two synthetic input files are created by `scripts/make_synthetic_data.py`:
-
-```text
-data/demo/digihero_synthetic.csv
-data/demo/psympact_synthetic.csv
 ```
 
 ---
@@ -136,7 +129,6 @@ Synthetic datasets created.
   DigiHero:  data/demo/digihero_synthetic.csv (... rows, ... columns; sep=';')
   PSYMPACT:  data/demo/psympact_synthetic.csv (... rows, ... columns; sep=',')
 
-Only these two synthetic CSV files are written by this script.
 These files are synthetic demonstration data only and do not reproduce manuscript estimates.
 ```
 
