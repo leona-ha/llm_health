@@ -1,0 +1,31 @@
+section,item,n,pct_total,pct_ai_users
+General AI usage,Yes,1850,80.0,100.0
+General AI usage,No,463,20.0,0.0
+General AI usage,Missing,0,0.0,0.0
+Reasons for general AI non-usage,No need / not useful,311,13.4,0.0
+Reasons for general AI non-usage,Privacy / security concerns,182,7.9,0.0
+Reasons for general AI non-usage,Lack of trust in AI,240,10.4,0.0
+Reasons for general AI non-usage,Don’t know how to use,95,4.1,0.0
+Reasons for general AI non-usage,Too expensive / paywall,106,4.6,0.0
+Reasons for general AI non-usage,Ethical concerns,171,7.4,0.0
+Reasons for general AI non-usage,Other (selected),54,2.3,0.0
+Reasons for general AI non-usage,Missing (all reasons NaN),0,0.0,0.0
+Models used among general AI users,ChatGPT,1622,70.1,87.7
+Models used among general AI users,Gemini,636,27.5,34.4
+Models used among general AI users,Claude,84,3.6,4.5
+Models used among general AI users,Grok,40,1.7,2.2
+Models used among general AI users,Perplexity,207,8.9,11.2
+Models used among general AI users,Llama,15,0.6,0.8
+Models used among general AI users,DeepSeek,39,1.7,2.1
+Models used among general AI users,Mistral,31,1.3,1.7
+Models used among general AI users,Copilot,264,11.4,14.3
+Models used among general AI users,Other model (selected),158,6.8,8.5
+Models used among general AI users,Missing (all model vars NaN),0,0.0,0.0
+Side effects / social impact (general AI users),Friends/relationships: improved (>0),124,5.4,6.7
+Side effects / social impact (general AI users),Friends/relationships: worsened (<0),35,1.5,1.9
+Side effects / social impact (general AI users),Friends/relationships: same (0),1691,73.1,91.4
+Side effects / social impact (general AI users),Friends/relationships: missing,0,0.0,0.0
+Side effects / dependency (general AI users),Feels dependent on AI (value > 1),496,21.4,26.8
+Side effects / dependency (general AI users),Feels dependent on AI (value > 1): missing,0,0.0,0.0
+Side effects / dependency (general AI users),Hard to decide without AI (value > 1),308,13.3,16.6
+Side effects / dependency (general AI users),Hard to decide without AI (value > 1): missing,0,0.0,0.0

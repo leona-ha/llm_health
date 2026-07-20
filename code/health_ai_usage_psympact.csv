@@ -1,0 +1,36 @@
+section,item,n,pct_total,pct_ai_users
+Health AI usage (derived: medical OR emotional),Yes,1258,54.4,67.9
+Health AI usage (derived: medical OR emotional),No,594,25.7,32.1
+Health AI usage (derived: medical OR emotional),Missing,461,19.9,0.0
+AI for Medical Purposes (derived health AI users),AI for Medical Purposes (any of 3; value 1–4),1242,53.7,67.1
+AI for Medical Purposes (derived health AI users),Symptom check / interpretation,1160,50.2,62.7
+AI for Medical Purposes (derived health AI users),Explain medical documents,954,41.2,51.6
+AI for Medical Purposes (derived health AI users),Fitness / nutrition,1007,43.5,54.4
+AI for Medical Purposes (derived health AI users),Missing (all medical items NaN),0,0.0,0.0
+AI for Emotional Purposes (derived health AI users),Used AI for emotional purposes (any situation item value 1–4),1180,51.0,63.8
+AI for Emotional Purposes (derived health AI users),Anxiety / worry,1026,44.4,55.5
+AI for Emotional Purposes (derived health AI users),Self-doubt / low mood,905,39.1,48.9
+AI for Emotional Purposes (derived health AI users),Loneliness,562,24.3,30.4
+AI for Emotional Purposes (derived health AI users),Relationship conflict,949,41.0,51.3
+AI for Emotional Purposes (derived health AI users),Self-reflection,932,40.3,50.4
+AI for Emotional Purposes (derived health AI users),Grief / loss,671,29.0,36.3
+AI for Emotional Purposes (derived health AI users),Impulsivity / substance use,302,13.1,16.3
+AI for Emotional Purposes (derived health AI users),Acute crisis,646,27.9,34.9
+AI for Emotional Purposes (derived health AI users),Other situation (selected),447,19.3,24.2
+AI for Emotional Purposes (derived health AI users),Missing (all emotional vars NaN),0,0.0,0.0
+Downstream consequences (derived health AI users),Avoided seeing a doctor,618,26.7,33.4
+Downstream consequences (derived health AI users),Prepared better for a doctor visit,779,33.7,42.1
+Downstream consequences (derived health AI users),Treated myself / changed behavior without a doctor,794,34.3,42.9
+Downstream consequences (derived health AI users),Decided to see a doctor,567,24.5,30.6
+Downstream consequences (derived health AI users),Increased worry / anxiety,471,20.4,25.5
+Downstream consequences (derived health AI users),Found comfort / reassurance,1011,43.7,54.6
+Downstream consequences (derived health AI users),"Lifestyle change (e.g., diet/exercise)",717,31.0,38.8
+Downstream consequences (derived health AI users),Missing (all consequence vars NaN),2,0.1,0.1
+Reasons for health AI non-usage (derived),No need / not useful,292,12.6,15.8
+Reasons for health AI non-usage (derived),Fear of misinformation,374,16.2,20.2
+Reasons for health AI non-usage (derived),Privacy concerns,272,11.8,14.7
+Reasons for health AI non-usage (derived),Liability / responsibility unclear,67,2.9,3.6
+Reasons for health AI non-usage (derived),Don’t know how to use,111,4.8,6.0
+Reasons for health AI non-usage (derived),Ethical concerns,126,5.4,6.8
+Reasons for health AI non-usage (derived),Other (selected),49,2.1,2.6
+Reasons for health AI non-usage (derived),Missing (all reasons NaN),0,0.0,0.0
