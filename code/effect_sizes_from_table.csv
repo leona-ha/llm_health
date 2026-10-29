@@ -1,0 +1,15 @@
+variable,variable_type,effect_metric,effect_size,interpretation,direction,digihero_valid_n,psympact_valid_n
+age_years,continuous,Hedges_g,-1.6011096634457818,large,DigiHero > PSYMPACT,28910,2265
+currently_employed,binary,Cohen_h,-0.012871346692375552,negligible,DigiHero > PSYMPACT,28554,2313
+currently_employed,binary,Odds_ratio,0.9734863934415983,higher odds in DigiHero,DigiHero > PSYMPACT,28554,2313
+currently_employed,binary,Phi_or_CramersV,0.0033944229962672803,negligible,,28554,2313
+education_years,continuous,Hedges_g,-0.20574076849491832,small,DigiHero > PSYMPACT,26217,2237
+eq5d_usual_activities,categorical,Cramers_V,0.16596729873239416,small,,12975,1979
+gender,categorical,Cramers_V,0.1457191546720305,small,,28910,2265
+lifetime_mental_health_diagnosis,binary,Cohen_h,1.1797969095194802,large,PSYMPACT > DigiHero,12300,2231
+lifetime_mental_health_diagnosis,binary,Odds_ratio,12.642510037380589,higher odds in PSYMPACT,PSYMPACT > DigiHero,12300,2231
+lifetime_mental_health_diagnosis,binary,Phi_or_CramersV,0.45613217526137984,medium,,12300,2231
+phq4_sum,continuous,Hedges_g,1.5045697001972933,large,PSYMPACT > DigiHero,12843,2313
+psych_treatment,binary,Cohen_h,1.1782810993875354,large,PSYMPACT > DigiHero,12917,2265
+psych_treatment,binary,Odds_ratio,16.436511723009815,higher odds in PSYMPACT,PSYMPACT > DigiHero,12917,2265
+psych_treatment,binary,Phi_or_CramersV,0.49988857745827536,medium,,12917,2265

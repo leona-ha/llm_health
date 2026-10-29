@@ -1,0 +1,35 @@
+variable,variable_type,sample,total_n,missing_n,valid_n,category,count,proportion,mean,sd
+age_years,continuous,DigiHero,28910,0,28910,,,,58.5,14.1
+age_years,continuous,PSYMPACT,2313,48,2265,,,,36.1,12.5
+education_years,continuous,DigiHero,28910,2693,26217,,,,15.2,2.9
+education_years,continuous,PSYMPACT,2313,76,2237,,,,14.6,3.1
+phq4_sum,continuous,DigiHero,28910,16067,12843,,,,2.06,2.25
+phq4_sum,continuous,PSYMPACT,2313,0,2313,,,,5.7,3.2
+currently_employed,binary,DigiHero,28910,356,28554,Yes,18459.0,0.6464593401975205,,
+currently_employed,binary,PSYMPACT,2313,0,2313,Yes,1481.0,0.640293990488543,,
+lifetime_mental_health_diagnosis,binary,DigiHero,28910,16610,12300,Yes,2097.0,0.1704878048780488,,
+lifetime_mental_health_diagnosis,binary,PSYMPACT,2313,82,2231,Yes,1611.0,0.7220977140295831,,
+psych_treatment,binary,DigiHero,28910,15993,12917,Yes,1048.0,0.08113339010606178,,
+psych_treatment,binary,PSYMPACT,2313,48,2265,Yes,1341.0,0.5920529801324503,,
+currently_employed,binary,DigiHero,28910,356,28554,No,10095.0,0.3535406598024795,,
+currently_employed,binary,PSYMPACT,2313,0,2313,No,832.0,0.359706009511457,,
+lifetime_mental_health_diagnosis,binary,DigiHero,28910,16610,12300,No,10203.0,0.8295121951219512,,
+lifetime_mental_health_diagnosis,binary,PSYMPACT,2313,82,2231,No,620.0,0.27790228597041683,,
+psych_treatment,binary,DigiHero,28910,15993,12917,No,11869.0,0.9188666098939382,,
+psych_treatment,binary,PSYMPACT,2313,48,2265,No,924.0,0.40794701986754967,,
+gender,categorical,DigiHero,28910,0,28910,Female,17103.0,0.5915946039432722,,
+gender,categorical,DigiHero,28910,0,28910,Male,11733.0,0.4058457281217572,,
+gender,categorical,DigiHero,28910,0,28910,Other,74.0,0.0025596679349705986,,
+gender,categorical,PSYMPACT,2313,48,2265,Female,1788.0,0.7894039735099337,,
+gender,categorical,PSYMPACT,2313,48,2265,Male,419.0,0.18498896247240618,,
+gender,categorical,PSYMPACT,2313,48,2265,Other,58.0,0.025607064017660046,,
+eq5d_usual_activities,categorical,DigiHero,28910,15935,12975,No problems,6583.0,0.5073603082851638,,
+eq5d_usual_activities,categorical,DigiHero,28910,15935,12975,Slight problems,3910.0,0.30134874759152214,,
+eq5d_usual_activities,categorical,DigiHero,28910,15935,12975,Moderate problems,1815.0,0.13988439306358383,,
+eq5d_usual_activities,categorical,DigiHero,28910,15935,12975,Severe problems,592.0,0.045626204238921005,,
+eq5d_usual_activities,categorical,DigiHero,28910,15935,12975,Unable,75.0,0.005780346820809248,,
+eq5d_usual_activities,categorical,PSYMPACT,2313,334,1979,No problems,693.0,0.3501768569984841,,
+eq5d_usual_activities,categorical,PSYMPACT,2313,334,1979,Slight problems,583.0,0.2945932289034866,,
+eq5d_usual_activities,categorical,PSYMPACT,2313,334,1979,Moderate problems,397.0,0.20060636685194544,,
+eq5d_usual_activities,categorical,PSYMPACT,2313,334,1979,Severe problems,275.0,0.13895907023749368,,
+eq5d_usual_activities,categorical,PSYMPACT,2313,334,1979,Unable,31.0,0.015664477008590198,,

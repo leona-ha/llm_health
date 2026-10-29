@@ -1,0 +1,71 @@
+Cell,cell N,Variable,Positive n / valid N (%),Missing n
+"Female, 18–27",348,Prepared for Medical Appointment,219/348 (62.9%),0
+"Female, 18–27",348,Avoided Medical Appointment,167/348 (48.0%),0
+"Female, 18–27",348,Induced Medical Appointment,153/318 (48.1%),30
+"Female, 18–27",348,Self-Treatment,220/348 (63.2%),0
+"Female, 18–27",348,Induces Lifestyle Change,185/275 (67.3%),73
+"Female, 18–27",348,Emotional Reassurance,280/305 (91.8%),43
+"Female, 18–27",348,Increased Worry,131/348 (37.6%),0
+"Male, 18–27",49,Prepared for Medical Appointment,26/49 (53.1%),0
+"Male, 18–27",49,Avoided Medical Appointment,25/49 (51.0%),0
+"Male, 18–27",49,Induced Medical Appointment,21/45 (46.7%),4
+"Male, 18–27",49,Self-Treatment,26/49 (53.1%),0
+"Male, 18–27",49,Induces Lifestyle Change,25/38 (65.8%),11
+"Male, 18–27",49,Emotional Reassurance,39/43 (90.7%),6
+"Male, 18–27",49,Increased Worry,25/49 (51.0%),0
+"Female, 28–37",299,Prepared for Medical Appointment,203/299 (67.9%),0
+"Female, 28–37",299,Avoided Medical Appointment,152/299 (50.8%),0
+"Female, 28–37",299,Induced Medical Appointment,156/277 (56.3%),22
+"Female, 28–37",299,Self-Treatment,200/299 (66.9%),0
+"Female, 28–37",299,Induces Lifestyle Change,188/240 (78.3%),59
+"Female, 28–37",299,Emotional Reassurance,251/269 (93.3%),30
+"Female, 28–37",299,Increased Worry,112/299 (37.5%),0
+"Male, 28–37",51,Prepared for Medical Appointment,27/51 (52.9%),0
+"Male, 28–37",51,Avoided Medical Appointment,24/51 (47.1%),0
+"Male, 28–37",51,Induced Medical Appointment,21/46 (45.7%),5
+"Male, 28–37",51,Self-Treatment,28/51 (54.9%),0
+"Male, 28–37",51,Induces Lifestyle Change,28/42 (66.7%),9
+"Male, 28–37",51,Emotional Reassurance,39/44 (88.6%),7
+"Male, 28–37",51,Increased Worry,13/51 (25.5%),0
+"Female, 38–47",205,Prepared for Medical Appointment,122/205 (59.5%),0
+"Female, 38–47",205,Avoided Medical Appointment,108/205 (52.7%),0
+"Female, 38–47",205,Induced Medical Appointment,87/193 (45.1%),12
+"Female, 38–47",205,Self-Treatment,141/205 (68.8%),0
+"Female, 38–47",205,Induces Lifestyle Change,120/166 (72.3%),39
+"Female, 38–47",205,Emotional Reassurance,175/187 (93.6%),18
+"Female, 38–47",205,Increased Worry,80/205 (39.0%),0
+"Male, 38–47",51,Prepared for Medical Appointment,34/51 (66.7%),0
+"Male, 38–47",51,Avoided Medical Appointment,25/51 (49.0%),0
+"Male, 38–47",51,Induced Medical Appointment,21/45 (46.7%),6
+"Male, 38–47",51,Self-Treatment,27/51 (52.9%),0
+"Male, 38–47",51,Induces Lifestyle Change,33/41 (80.5%),10
+"Male, 38–47",51,Emotional Reassurance,42/44 (95.5%),7
+"Male, 38–47",51,Increased Worry,24/51 (47.1%),0
+"Female, 48–57",109,Prepared for Medical Appointment,68/107 (63.6%),2
+"Female, 48–57",109,Avoided Medical Appointment,49/107 (45.8%),2
+"Female, 48–57",109,Induced Medical Appointment,50/100 (50.0%),9
+"Female, 48–57",109,Self-Treatment,68/107 (63.6%),2
+"Female, 48–57",109,Induces Lifestyle Change,70/90 (77.8%),19
+"Female, 48–57",109,Emotional Reassurance,86/92 (93.5%),17
+"Female, 48–57",109,Increased Worry,36/107 (33.6%),2
+"Male, 48–57",41,Prepared for Medical Appointment,26/41 (63.4%),0
+"Male, 48–57",41,Avoided Medical Appointment,20/41 (48.8%),0
+"Male, 48–57",41,Induced Medical Appointment,18/40 (45.0%),1
+"Male, 48–57",41,Self-Treatment,27/41 (65.9%),0
+"Male, 48–57",41,Induces Lifestyle Change,27/35 (77.1%),6
+"Male, 48–57",41,Emotional Reassurance,31/38 (81.6%),3
+"Male, 48–57",41,Increased Worry,18/41 (43.9%),0
+"Female, 58+",33,Prepared for Medical Appointment,17/33 (51.5%),0
+"Female, 58+",33,Avoided Medical Appointment,14/33 (42.4%),0
+"Female, 58+",33,Induced Medical Appointment,6/28 (21.4%),5
+"Female, 58+",33,Self-Treatment,18/33 (54.5%),0
+"Female, 58+",33,Induces Lifestyle Change,9/25 (36.0%),8
+"Female, 58+",33,Emotional Reassurance,18/24 (75.0%),9
+"Female, 58+",33,Increased Worry,5/33 (15.2%),0
+"Male, 58+",23,Prepared for Medical Appointment,12/23 (52.2%),0
+"Male, 58+",23,Avoided Medical Appointment,15/23 (65.2%),0
+"Male, 58+",23,Induced Medical Appointment,11/22 (50.0%),1
+"Male, 58+",23,Self-Treatment,16/23 (69.6%),0
+"Male, 58+",23,Induces Lifestyle Change,12/17 (70.6%),6
+"Male, 58+",23,Emotional Reassurance,15/20 (75.0%),3
+"Male, 58+",23,Increased Worry,8/23 (34.8%),0
