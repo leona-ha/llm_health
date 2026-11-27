@@ -4,7 +4,7 @@ __pycache__/
 .venv/
 data/raw/
 data/private/
-results/*
+code/*.csv
 !results/demo/
 !results/demo/.gitkeep
 *.sav
